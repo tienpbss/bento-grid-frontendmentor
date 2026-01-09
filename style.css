@@ -1,0 +1,269 @@
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  background: rgb(245, 245, 245);
+}
+@media only screen and (min-width: 768px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.bento-grid {
+  margin: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+@media only screen and (min-width: 768px) {
+  .bento-grid {
+    display: grid;
+    margin: 5em;
+    max-width: 1024px;
+    grid-template-areas: "area7  area1   area1   area4" "area7  area2   area3   area4" "area8  area2   area3   area4" "area8  area6   area5   area5";
+  }
+}
+
+.card1 {
+  border-radius: 10px;
+  text-align: center;
+  background-color: hsl(256, 67%, 59%);
+  color: white;
+  padding: 2rem;
+}
+.card1 img {
+  display: block;
+}
+.card1 .title {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+.card1 .title .speed {
+  color: hsl(39, 100%, 71%);
+}
+.card1 .title .faster {
+  font-style: italic;
+}
+.card1 img {
+  height: 2rem;
+  width: auto;
+  margin: 1rem auto 0;
+}
+.card1 p {
+  margin: 0.2rem 0 0;
+}
+@media only screen and (min-width: 768px) {
+  .card1 {
+    grid-area: area1;
+  }
+}
+
+.card2 {
+  border-radius: 10px;
+  padding: 1rem;
+  background-color: white;
+}
+.card2 img {
+  display: block;
+}
+.card2 img {
+  width: 100%;
+  height: auto;
+  border-radius: 50px;
+  margin-bottom: 1.5rem;
+}
+.card2 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 7%);
+}
+@media only screen and (min-width: 768px) {
+  .card2 {
+    grid-area: area2;
+  }
+}
+
+.card3 {
+  border-radius: 10px;
+  background-color: hsl(39, 100%, 71%);
+  padding: 1rem 1rem 0;
+}
+.card3 img {
+  display: block;
+}
+.card3 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 7%);
+  margin-bottom: 1rem;
+}
+.card3 img {
+  width: 70%;
+}
+@media only screen and (min-width: 768px) {
+  .card3 {
+    grid-area: area3;
+    display: flex;
+    flex-direction: column;
+  }
+  .card3 img {
+    width: 100%;
+    margin-top: auto;
+  }
+}
+
+.card4 {
+  border-radius: 10px;
+  background-color: hsl(254, 88%, 90%);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.card4 img {
+  display: block;
+}
+.card4 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 7%);
+}
+.card4 img {
+  width: 100%;
+  margin: 2rem 0;
+}
+@media only screen and (min-width: 768px) {
+  .card4 {
+    grid-area: area4;
+    text-align: left;
+  }
+}
+
+.card5 {
+  border-radius: 10px;
+  padding: 1rem 3rem;
+  text-align: center;
+  background-color: hsl(256, 67%, 59%);
+}
+.card5 img {
+  display: block;
+}
+.card5 img {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+.card5 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 100%);
+}
+@media only screen and (min-width: 768px) {
+  .card5 {
+    grid-area: area5;
+    display: flex;
+    text-align: left;
+    gap: 1rem;
+    padding: 1rem;
+    align-items: center;
+  }
+  .card5 img {
+    height: auto;
+    margin: 0;
+    width: 50%;
+    height: auto;
+    align-self: center;
+  }
+}
+
+.card6 {
+  border-radius: 10px;
+  padding: 2rem 1rem;
+  background-color: white;
+}
+.card6 img {
+  display: block;
+}
+.card6 .text span {
+  display: block;
+  font-size: 3rem;
+  font-weight: 500;
+}
+.card6 img {
+  width: 60%;
+  margin-top: 1.5rem;
+}
+@media only screen and (min-width: 768px) {
+  .card6 {
+    grid-area: area6;
+  }
+  .card6 img {
+    width: 100%;
+  }
+}
+
+.card7 {
+  border-radius: 10px;
+  padding: 2rem;
+  background-color: hsl(31, 66%, 93%);
+}
+.card7 img {
+  display: block;
+}
+.card7 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 7%);
+  margin-bottom: 2rem;
+}
+.card7 .title span {
+  color: hsl(256, 67%, 59%);
+  font-style: italic;
+}
+.card7 img {
+  width: 60%;
+}
+@media only screen and (min-width: 768px) {
+  .card7 {
+    grid-area: area7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .card7 img {
+    width: 100%;
+  }
+}
+
+.card8 {
+  border-radius: 10px;
+  padding: 2rem;
+  background-color: hsl(39, 100%, 71%);
+}
+.card8 img {
+  display: block;
+}
+.card8 .title {
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: hsl(0, 0%, 7%);
+}
+.card8 img {
+  width: 70%;
+  margin-top: 2rem;
+}
+@media only screen and (min-width: 768px) {
+  .card8 {
+    grid-area: area8;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .card8 img {
+    width: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */

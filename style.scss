@@ -1,0 +1,266 @@
+$purple-100: hsl(254, 88%, 90%);
+$purple-500: hsl(256, 67%, 59%);
+$yellow-100: hsl(31, 66%, 93%);
+$yellow-500: hsl(39, 100%, 71%);
+$white: hsl(0, 0%, 100%);
+$black: hsl(0, 0%, 7%);
+
+@mixin card-base {
+    border-radius: 10px;
+    img {
+        display: block;
+    }
+}
+
+@mixin font-title($text-color) {
+    font-weight: 600;
+    font-size: 1.75rem;
+    color: $text-color;
+}
+
+@mixin response-tablet() {
+    @media only screen and (min-width: 768px) {
+        @content;
+    }
+}
+
+// * {
+//     border: 1px solid red;
+// }
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    background: rgb(245 245 245);
+
+    @include response-tablet(){
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.bento-grid {
+    margin: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    @include response-tablet() {
+        display: grid;
+        margin: 5em;
+        max-width: 1024px;
+
+        grid-template-areas:
+            "area7  area1   area1   area4"
+            "area7  area2   area3   area4"
+            "area8  area2   area3   area4"
+            "area8  area6   area5   area5";
+    }
+}
+
+.card1 {
+    @include card-base();
+    text-align: center;
+    background-color: $purple-500;
+    color: white;
+    padding: 2rem;
+    .title {
+        font-size: 2.5rem;
+        font-weight: 600;
+
+        .speed {
+            color: $yellow-500;
+        }
+        .faster {
+            font-style: italic;
+        }
+    }
+    img {
+        height: 2rem;
+        width: auto;
+        margin: 1rem auto 0;
+    }
+    p {
+        margin: 0.2rem 0 0;
+    }
+
+    @include response-tablet() {
+        grid-area: area1;
+    }
+}
+
+.card2 {
+    @include card-base();
+    padding: 1rem;
+    background-color: white;
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 50px;
+        margin-bottom: 1.5rem;
+    }
+    .title {
+        @include font-title($black);
+    }
+
+    @include response-tablet() {
+        grid-area: area2;
+    }
+}
+
+.card3 {
+    @include card-base();
+    background-color: $yellow-500;
+    padding: 1rem 1rem 0;
+
+    .title {
+        @include font-title($black);
+        margin-bottom: 1rem;
+    }
+
+    img {
+        width: 70%;
+    }
+
+    @include response-tablet() {
+        grid-area: area3;
+        display: flex;
+        flex-direction: column;
+        img {
+            width: 100%;
+            margin-top: auto;
+        }
+    }
+}
+
+.card4 {
+    @include card-base();
+    background-color: $purple-100;
+    text-align: center;
+    padding: 2rem 1rem;
+    .title {
+        @include font-title($black);
+    }
+
+    img {
+        width: 100%;
+        margin: 2rem 0;
+    }
+
+    @include response-tablet() {
+        grid-area: area4;
+        text-align: left;
+    }
+}
+
+.card5 {
+    @include card-base();
+    padding: 1rem 3rem;
+    text-align: center;
+    background-color: $purple-500;
+    img {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+    .title {
+        @include font-title($white);
+    }
+
+    @include response-tablet() {
+        grid-area: area5;
+        display: flex;
+        text-align: left;
+        gap: 1rem;
+        padding: 1rem;
+        align-items: center;
+        img {
+            height: auto;
+            margin: 0;
+            width: 50%;
+            height: auto;
+            align-self: center;
+        }
+    }
+}
+
+.card6 {
+    @include card-base();
+    padding: 2rem 1rem;
+    background-color: white;
+    .text {
+        span {
+            display: block;
+            font-size: 3rem;
+            font-weight: 500;
+        }
+    }
+    img {
+        width: 60%;
+        margin-top: 1.5rem;
+    }
+
+    @include response-tablet() {
+        grid-area: area6;
+        img {
+            width: 100%;
+        }
+    }
+}
+
+.card7 {
+    @include card-base();
+    padding: 2rem;
+    background-color: $yellow-100;
+
+    .title {
+        @include font-title($black);
+        span {
+            color: $purple-500;
+            font-style: italic;
+        }
+        margin-bottom: 2rem;
+    }
+    img {
+        width: 60%;
+    }
+
+    @include response-tablet() {
+        grid-area: area7;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        img {
+            width: 100%;
+        }
+    }
+}
+
+.card8 {
+    @include card-base();
+    padding: 2rem;
+    background-color: $yellow-500;
+    .title {
+        @include font-title($black);
+    }
+
+    img {
+        width: 70%;
+        margin-top: 2rem;
+    }
+
+    @include response-tablet() {
+        grid-area: area8;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        img {
+            width: 100%;
+        }
+    }
+}
